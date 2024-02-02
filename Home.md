@@ -1,3 +1,6 @@
+> [!NOTE]
+> this wiki is no longer in use go to [Op_tools wiki](https://game-mods-studio.github.io/wikis/Op_bosses/Op_bosses.html) instead
+
 # Op_tools is the first mod that Game Mod Studios made
 ## Op_tools is a mod that:
 **Gives you op tools and armor that almost make you a god by:**
